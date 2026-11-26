@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body {
+  background-color: #F8FAFC;
+  /* Slate 50 - lembut di mata */
+  color: #0F172A;
+  /* Slate 900 - teks gelap tajam */
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
